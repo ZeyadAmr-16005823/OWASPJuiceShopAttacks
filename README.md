@@ -18,9 +18,9 @@ The default Content Security Policy initially blocked inline script execution. F
 
 **Evidence:**
 
-![Stored XSS — Burp Suite Repeater evidence](assets/screenshots/stored-xss-burp-repeater.png)
+![Stored XSS — Burp Suite Repeater evidence](<img width="1366" height="768" alt="stored-xss-burp-repeater" src="https://github.com/user-attachments/assets/8f27727d-f8e7-4e8d-a561-4f67e105d694" />)
 
-![Stored XSS — Browser confirmation](assets/screenshots/stored-xss-confirmation.png)
+![Stored XSS — Browser confirmation](<img width="1366" height="768" alt="stored-xss-confirmation" src="https://github.com/user-attachments/assets/499b750d-54a9-4559-8ef2-8106224adce9" />)
 
 ---
 
@@ -34,9 +34,9 @@ By intercepting the profile update request, I demonstrated that the username inp
 
 **Evidence:**
 
-![OS Command Injection — Burp Suite Proxy evidence](assets/screenshots/os-command-injection-burp-proxy.png)
+![OS Command Injection — Burp Suite Proxy evidence](<img width="2048" height="1283" alt="os-command-injection-burp-proxy" src="https://github.com/user-attachments/assets/a392f7ab-de6f-4024-b265-bf304161781f" />)
 
-![OS Command Injection — Profile output](assets/screenshots/os-command-injection-output.png)
+![OS Command Injection — Profile output](<img width="969" height="702" alt="os-command-injection-output" src="https://github.com/user-attachments/assets/466d64a0-87f1-44f3-a8b3-e58c26d36edb" />)
 
 ---
 
